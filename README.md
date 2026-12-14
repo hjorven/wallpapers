@@ -131,3 +131,9 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. Opening `index.html` straight from the disk does not work, because the page loads `wallpapers.json`.
 
+## License
+
+- **Wallpapers** (everything under `themes/` and `downloads/`): [Creative Commons Attribution 4.0 International](LICENSE-wallpapers.txt). You may use, change and share them, also commercially, as long as you name the source, for example "Wallpaper by hjorven, github.com/hjorven/wallpapers, CC BY 4.0". Setting one as your own wallpaper needs no credit.
+- **Code** (the page, `render/worker.js` and everything under `tools/`): [MIT License](LICENSE).
+
+Bundled third-party files keep their own licences: Pyodide (MPL 2.0), numpy (BSD-3-Clause) and Pillow (MIT-CMU) in `render/pyodide/`, see [`render/pyodide/README.txt`](render/pyodide/README.txt), and the DejaVu fonts in `tools/gen/fonts/`, see [`LICENSE-DejaVu.txt`](tools/gen/fonts/LICENSE-DejaVu.txt).
